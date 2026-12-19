@@ -1,0 +1,12 @@
+| Command | Purpose |
+|---|---|
+| `git clone URL` | Download a repository |
+| `git status` | Check changed files |
+| `git branch` | See available branches |
+| `git checkout -b branch-name` | Create a branch |
+| `git checkout main` | Switch to main |
+| `git pull origin main` | Download latest main changes |
+| `git add .` | Prepare changed files |
+| `git commit -m "message"` | Save changes |
+| `git push origin branch-name` | Upload your branch |
+| `git merge main` | Merge main into current branch |
